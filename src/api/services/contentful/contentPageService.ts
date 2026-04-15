@@ -1,9 +1,15 @@
 import { contentfulClient } from '../../clients/contentfulClient';
+import type { Document } from '@contentful/rich-text-types';
+
 export type PageCollectionResponse = {
   pageCollection: {
     items: PageItem[];
   };
 };
+
+export interface RichTextCMSI {
+  json: Document;
+}
 
 export type CMSAsset = {
   url: string;
@@ -14,9 +20,7 @@ export type PageItem = {
   sys: {
     id: string;
   };
-  intro: {
-    json: RichTextDocument;
-  };
+  intro: RichTextCMSI;
   headerImage: null | CMSAsset;
   title: string;
 };

@@ -8,6 +8,7 @@ const Layout = () => {
     <Box
       p={4}
       minH="100vh"
+      minW="100vw"
       bg="#79c9f7"
       bgImage={`url(${bgImage})`}
       bgAttachment="fixed"
@@ -15,7 +16,7 @@ const Layout = () => {
       bgSize="cover"
       backgroundPosition="center"
     >
-      <HStack mb={6} align="center" justify="center">
+      <HStack mb={6} align="center" justify="center" flexDirection={{ base: 'column', md: 'row' }}>
         <Link to="/">
           <Button variant="ghost">Neo Bestiary</Button>
         </Link>
