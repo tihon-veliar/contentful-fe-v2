@@ -1,6 +1,6 @@
 import { Box, Image } from '@chakra-ui/react';
 import { keyframes } from '@emotion/react';
-import type { CMSAsset } from '@/types/contentful';
+import type { CMSAsset } from '@/api/services/contentful/contentPageService';
 
 const pulse = keyframes`
   0% {
