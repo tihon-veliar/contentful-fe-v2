@@ -5,10 +5,10 @@ export type PageCollectionResponse = {
   };
 };
 
-export type ContentfulImage = {
+export type CMSAsset = {
   url: string;
   title: string;
-};
+} | null;
 
 export type PageItem = {
   sys: {
@@ -17,7 +17,7 @@ export type PageItem = {
   intro: {
     json: RichTextDocument;
   };
-  headerImage: null | ContentfulImage;
+  headerImage: null | CMSAsset;
   title: string;
 };
 
